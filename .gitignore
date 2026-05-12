@@ -181,6 +181,7 @@ pyrightconfig.json
 .omc/research/
 .omc/
 .omx/
+data/corpCode.xml
 
 # Local agent/worktree artifacts (never commit)
 .claude/
